@@ -1,0 +1,24 @@
+{
+    "dbcode.connections": [
+        {
+            "connectionId": "oH623Fdylmy4AE_W5L-8Y",
+            "name": "SQL Server",
+            "driver": "mssql",
+            "connectionType": "host",
+            "host": "LUIS",
+            "port": 1433,
+            "ssl": true,
+            "sslTrustCertificate": true,
+            "authMethod": "windows",
+            "username": "luis\\profe",
+            "savePassword": "secretStorage",
+            "readOnly": false,
+            "postConnectionSqlType": "inline",
+            "connectionTimeout": 30,
+            "pinnedConnectionTimeout": "0",
+            "introspection": {
+                "progressive": false
+            }
+        }
+    ]
+}
